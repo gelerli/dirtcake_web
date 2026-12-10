@@ -83,7 +83,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
       id: "case-study",
       label: "Case Study",
       description:
-        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, Background Illstration and UI Design... Click the thumbnail to see the details 👉",
+        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, and Background Illstration... Click the thumbnail to see the details 👉",
       projects: [
         {
           id: "case-study-1",
