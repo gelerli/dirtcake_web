@@ -65,6 +65,17 @@
     "width": 240,
     "height": 180
   },
+  "cihangelerli/thumbnails/thumbnail-case-1": {
+    "kind": "thumb",
+    "v": "b6fda2a0",
+    "variants": [
+      240,
+      480,
+      720
+    ],
+    "width": 240,
+    "height": 180
+  },
   "cihangelerli/thumbnails/thumbnail-game-background-telenovella": {
     "kind": "thumb",
     "v": "a291145d",
@@ -754,6 +765,66 @@
       960
     ],
     "width": 800,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-case-1-asset-01": {
+    "kind": "gallery",
+    "v": "c8758df8",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 641,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-case-1-asset-02": {
+    "kind": "gallery",
+    "v": "04ce437a",
+    "variants": [
+      480,
+      720
+    ],
+    "width": 640,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-case-1-layout-01": {
+    "kind": "gallery",
+    "v": "f07443d1",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 1086,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-case-1-layout-02": {
+    "kind": "gallery",
+    "v": "03db5dc6",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 1086,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-case-1-overpaint-01": {
+    "kind": "gallery",
+    "v": "ba58a304",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 368,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-case-1-overpaint-02": {
+    "kind": "gallery",
+    "v": "702fa06e",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 368,
     "height": 480
   },
   "cihangelerli/gallery/gallery-game-background-telenovella-01": {

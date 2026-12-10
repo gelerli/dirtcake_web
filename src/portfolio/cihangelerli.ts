@@ -80,377 +80,55 @@ export const CIHAN_GELERLI_PORTFOLIO = {
   },
   categories: [
     {
-      id: "illustration",
-      label: "Illustration",
+      id: "case-study",
+      label: "Case Study",
       description:
-        "My personal selection of illustrations and posters I did for a wide variety of projects and clients. Click on the thumbnails to view details for each project. 👉",
+        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, Background Illstration and UI Design... Click the thumbnail to see the details 👉",
       projects: [
         {
-          id: "illustration-project-1",
-          title: "Bad Friends",
-          subtitle: "3D illustration and character design - Personal Project",
-          link: {
-            label: "See more on Behance",
-            url: "https://www.behance.net/gallery/101011133/Bad-Friends",
-          },
-          description:
-            "Original characters and 3D illustration created for a personal project, modeled, rigged, textures and rendered entirely in Blender. The project was created to explore character design and 3D illustration techniques.",
-          thumbnail: {
-            src: "cihangelerli/thumbnails/thumbnail-illustration-bad-friends.webp",
-            alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-01.webp",
-              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-02.webp",
-              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-03.webp",
-              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-04.webp",
-              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
-            },
-          ],
-        },
-        {
-          id: "illustration-project-2",
-          title: "Netizens",
-          subtitle: "Tron inspired tech context illustration for a startup",
-          link: {
-            label: "See more on Behance",
-            url: "https://www.behance.net/gallery/69727933/Illustration-for-Blockchain-based-CDN",
-          },
-          description:
-            "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-          thumbnail: {
-            src: "cihangelerli/thumbnails/thumbnail-illustration-cdn.webp",
-            alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-cdn-01.webp",
-              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-cdn-02.webp",
-              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-cdn-03.webp  ",
-              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-cdn-04.webp",
-              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-cdn-05.webp",
-              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-cdn-06.webp",
-              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
-            },
-          ],
-        },
-        {
-          id: "illustration-project-3",
-          title: "Global Game Jam İstanbul 2024",
-          subtitle: "Poster illustration for a game jam event",
-          /*
-          link: { label: "Link", url: "https://example.com/" },
-          */
-          description:
-            "I was lucky to draw and illustrate the poster for the Global Game Jam İstanbul 2024 that reflects the theme and the spirit of the event.",
-          thumbnail: {
-            src: "cihangelerli/thumbnails/thumbnail-illustration-ggj.webp",
-            alt: "Digital poster illustration for Global Game Jam İstanbul 2024 event",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-ggj-01.webp",
-              alt: "Post-apocalyptic dystopian desert scene with character repairing their sci-fi vehicles",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-ggj-02.webp",
-              alt: "Detail of post-apocalyptic dystopian desert scene with character repairing their sci-fi vehicles",
-            },
-          ],
-        },
-        {
-          id: "illustration-project-4",
-          title: "Come Together",
+          id: "case-study-1",
+          title: "Case Study - I",
           subtitle:
-            "Poster illustration for a Beatles themed night at a big venue",
-          link: {
-            label: "See more on Behance",
-            url: "https://www.behance.net/gallery/169121245/Come-Together",
-          },
-          description:
-            "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
-          thumbnail: {
-            src: "cihangelerli/thumbnails/thumbnail-illustration-come-together.webp",
-            alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-come-together-01.webp",
-              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-come-together-02.webp",
-              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-come-together-03.webp",
-              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-come-together-04.webp",
-              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
-            },
-          ],
-        },
-        {
-          id: "illustration-project-5",
-          title: "Work Together",
-          subtitle:
-            "Work themed editorial vector illustrations for a corporate client (Upwork)",
-          link: {
-            label: "See more on Behance",
-            url: "https://www.behance.net/gallery/247464609/Minimalistic-Character-Design-illustration",
-          },
-          /*
-          description:
-            "Work themed editorial vector illustrations for a corporate client (Upwork)",
-          */
-          thumbnail: {
-            src: "cihangelerli/thumbnails/thumbnail-illustration-work.webp",
-            alt: "Work themed editorial vector illustrations for a corporate client (Upwork)",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-work-01.webp",
-              alt: "Work themed editorial vector illustrations for a corporate client (Upwork)",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-illustration-work-02.webp",
-              alt: "Work themed editorial vector illustrations for a corporate client (Upwork)",
-            },
-          ],
-        },
-      ],
-    },
-    {
-      id: "isometric-game-art",
-      label: "Isometric Art",
-      description:
-        "Find my favorite isometric illustrations and assets for various game and animation projects here 📍",
-      projects: [
-        {
-          id: "isometric-game-art-project-1",
-          title: "Code Name: Cat City",
-          subtitle:
-            "Vector game art assets and illustrations for a mobile game",
-          /*  
-          link: { label: "Link", url: "https://example.com/" },
-          */
-          description:
-            "Was commissioned to create a series of isometric vector illustrations and game assets for a sliding seas clone set in a city where cats live. The project was cancelled.",
-          thumbnail: {
-            src: "cihangelerli/thumbnails/thumbnail-isometric-cats.webp",
-            alt: "Colorful isometric game scene with cats on green paths and small structures",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-cats-01.webp",
-              alt: "Colorful isometric game scene with green paths and small structures",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-cats-02.webp",
-              alt: "Detail of a colorful isometric game scene with green paths and small structures",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-cats-03.webp",
-              alt: "Detail of a colorful isometric game scene with green paths and small structures",
-            },
-          ],
-        },
-        {
-          id: "isometric-game-art-project-2",
-          title: "Pixel İstanbul",
-          subtitle:
-            "Isometric pixel art city illustration for an animation film project",
-          link: {
-            label: "Watch the film on Behance",
-            url: "https://www.behance.net/gallery/133918589/Logo-36th-Anniversary/",
-          },
-          description:
-            "Isometric pixel art city and building illustrations and assets created for an animated film project. The growth and progress of the subject company over the years was visualized through the growth and progression of the company building.",
-          thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-isometric-pixelcity.webp",
-            alt: "Collection of pixel art isometric buildings and animation assets",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-01.webp",
-              alt: "Wide pixel-art city block with streets, buildings, trees, and a waterfront",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-02.webp",
-              alt: "Sketch of a detailed isometric city illustration with buildings and streets and other assets",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-03.webp",
-              alt: "Sketch of an isometric city buildings and environment assets arranged on a grid",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-04.webp",
-              alt: "Sketch of an isometric building and its growth stages as assets arranged on a grid",
-            },
-          ],
-        },
-        {
-          id: "isometric-game-art-project-3",
-          title: "Surreal isometric animation scene",
-          subtitle:
-            "Escher-inspired isometric illustration for an animation film project",
-          link: {
-            label: "Watch the film on Behance",
-            url: "https://www.behance.net/gallery/133918589/Logo-36th-Anniversary/",
-          },
-          description:
-            "Isometric vector illustration and assets created for an animated film project. The scene was inspired by Escher's work and features surreal architecture and impossible structures.",
-          thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-isometric-surreal.webp",
-            alt: "Collection of vector art isometric building and other animation assets",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-surreal-01.webp",
-              alt: "A surreal isometric scene vector illustration with impossible structures and Escher-inspired architecture",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-surreal-02.webp",
-              alt: "A surreal isometric scene vector illustration with impossible structures and Escher-inspired architecture",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-surreal-03.webp",
-              alt: "Sketch of a surreal isometric scene and its assets",
-            },
-          ],
-        },
-        {
-          id: "isometric-game-art-project-4",
-          title: "Isometric Lille",
-          subtitle:
-            "An isometric game project set in the city of Lille, France",
-          /*
-          link: { label: "Link", url: "https://example.com/" },
-          */
-          description:
-            "Isometric vector illustration and assets created for a game project that uses the actual city of Lille and its landmark buildings in France as its setting.",
-          thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-isometric-lille.webp",
-            alt: "Collection of vector art isometric buildings and game art assets",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-lille-01.webp",
-              alt: "Sketch of an isometric city buildings and environment assets arranged on a grid",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-lille-02.webp",
-              alt: "Sketch of an isometric city buildings and environment assets arranged on a grid",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-lille-03.webp",
-              alt: "Sketch of an isometric river tiles and environment assets arranged on a grid",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-lille-04.webp",
-              alt: "Sketch of an isometric river tiles and environment assets arranged on a grid",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-isometric-lille-05.webp",
-              alt: "Sketch of an isometric river tiles and environment assets arranged on a grid",
-            },
-          ],
-        },
-      ],
-    },
-    {
-      id: "game-backgrounds",
-      label: "Game Backgrounds",
-      description:
-        "Some of my best raster and vector background illustrations and layered assets for games and other digital products ✌️",
-      projects: [
-        {
-          id: "game-backgrounds-project-1",
-          title: "Game Backgrounds - I",
-          subtitle:
-            "Layered background illustrations and assets for a visual novel style game",
+            "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations for a job application case study that reflects my skills for in Game art and 2D illustration, Game Asset Production, Background Illstration and UI Design...",
           /*  
           link: { label: "Link", url: "https://example.com/" },
           description:
             "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
           */
           thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-game-background-telenovella.webp",
-            alt: "Layered background illustrations and assets for a visual novel style game",
+            src: "/cihangelerli/thumbnails/thumbnail-case-1.webp",
+            alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
           },
           gallery: [
             {
-              src: "/cihangelerli/gallery/gallery-game-background-telenovella-01.webp",
-              alt: "Layered background illustrations and assets for a visual novel style game",
+              src: "/cihangelerli/gallery/gallery-case-1-layout-01.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
             },
             {
-              src: "/cihangelerli/gallery/gallery-game-background-telenovella-02.webp",
-              alt: "Layered background illustrations and assets for a visual novel style game",
+              src: "/cihangelerli/gallery/gallery-case-1-layout-02.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
             },
             {
-              src: "/cihangelerli/gallery/gallery-game-background-telenovella-03.webp",
-              alt: "Layered background illustrations and assets for a visual novel style game",
+              src: "/cihangelerli/gallery/gallery-case-1-overpaint-01.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
             },
             {
-              src: "/cihangelerli/gallery/gallery-game-background-telenovella-04.webp",
-              alt: "Layered background illustrations and assets for a visual novel style game",
-            },
-          ],
-        },
-        {
-          id: "game-backgrounds-project-2",
-          title: "Game Backgrounds - II",
-          subtitle:
-            "Vector background illustrations and animation assets for a browser based animation SAAS startup",
-          link: { label: "Link", url: "https://www.animatron.com/studio" },
-          /*
-          description:
-            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-          */
-          thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-game-background-zombie-walk.webp",
-            alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-game-background-zombie-walk-01.webp",
-              alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup ",
+              src: "/cihangelerli/gallery/gallery-case-1-overpaint-02.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
             },
             {
-              src: "/cihangelerli/gallery/gallery-game-background-zombie-walk-02.webp",
-              alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup ",
+              src: "/cihangelerli/gallery/gallery-case-1-asset-01.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-asset-02.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
             },
           ],
         },
       ],
     },
+
     {
       id: "ui-design",
       label: "UI Design",
@@ -784,6 +462,381 @@ export const CIHAN_GELERLI_PORTFOLIO = {
             {
               src: "/cihangelerli/gallery/gallery-UI-MISC-qa-illu-icons.webp",
               alt: "illustrated icons and UI assets for various games - Illustrated QA icons",
+            },
+          ],
+        },
+      ],
+    },
+
+    {
+      id: "illustration",
+      label: "Illustration",
+      description:
+        "My personal selection of illustrations and posters I did for a wide variety of projects and clients. Click on the thumbnails to view details for each project. 👉",
+      projects: [
+        {
+          id: "illustration-project-1",
+          title: "Bad Friends",
+          subtitle: "3D illustration and character design - Personal Project",
+          link: {
+            label: "See more on Behance",
+            url: "https://www.behance.net/gallery/101011133/Bad-Friends",
+          },
+          description:
+            "Original characters and 3D illustration created for a personal project, modeled, rigged, textures and rendered entirely in Blender. The project was created to explore character design and 3D illustration techniques.",
+          thumbnail: {
+            src: "cihangelerli/thumbnails/thumbnail-illustration-bad-friends.webp",
+            alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-01.webp",
+              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-02.webp",
+              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-03.webp",
+              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-bad-friends-04.webp",
+              alt: "Colorful 3D characters in a surreal environment, hanging out together as friends",
+            },
+          ],
+        },
+        {
+          id: "illustration-project-2",
+          title: "Netizens",
+          subtitle: "Tron inspired tech context illustration for a startup",
+          link: {
+            label: "See more on Behance",
+            url: "https://www.behance.net/gallery/69727933/Illustration-for-Blockchain-based-CDN",
+          },
+          description:
+            "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+          thumbnail: {
+            src: "cihangelerli/thumbnails/thumbnail-illustration-cdn.webp",
+            alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-cdn-01.webp",
+              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-cdn-02.webp",
+              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-cdn-03.webp  ",
+              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-cdn-04.webp",
+              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-cdn-05.webp",
+              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-cdn-06.webp",
+              alt: "Vector illustration for Blockchain based Content Delivery Network Startup depictin scenes from the every day life of people using their technology and services in a Tron inspired tech context",
+            },
+          ],
+        },
+        {
+          id: "illustration-project-3",
+          title: "Global Game Jam İstanbul 2024",
+          subtitle: "Poster illustration for a game jam event",
+          /*
+          link: { label: "Link", url: "https://example.com/" },
+          */
+          description:
+            "I was lucky to draw and illustrate the poster for the Global Game Jam İstanbul 2024 that reflects the theme and the spirit of the event.",
+          thumbnail: {
+            src: "cihangelerli/thumbnails/thumbnail-illustration-ggj.webp",
+            alt: "Digital poster illustration for Global Game Jam İstanbul 2024 event",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-ggj-01.webp",
+              alt: "Post-apocalyptic dystopian desert scene with character repairing their sci-fi vehicles",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-ggj-02.webp",
+              alt: "Detail of post-apocalyptic dystopian desert scene with character repairing their sci-fi vehicles",
+            },
+          ],
+        },
+        {
+          id: "illustration-project-4",
+          title: "Come Together",
+          subtitle:
+            "Poster illustration for a Beatles themed night at a big venue",
+          link: {
+            label: "See more on Behance",
+            url: "https://www.behance.net/gallery/169121245/Come-Together",
+          },
+          description:
+            "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
+          thumbnail: {
+            src: "cihangelerli/thumbnails/thumbnail-illustration-come-together.webp",
+            alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-come-together-01.webp",
+              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-come-together-02.webp",
+              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-come-together-03.webp",
+              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-come-together-04.webp",
+              alt: "Vector illustration for a Beatles themed night at a big venue. The poster was inspired by my favorite Beatles songs and the spirit of their music.",
+            },
+          ],
+        },
+        {
+          id: "illustration-project-5",
+          title: "Work Together",
+          subtitle:
+            "Work themed editorial vector illustrations for a corporate client (Upwork)",
+          link: {
+            label: "See more on Behance",
+            url: "https://www.behance.net/gallery/247464609/Minimalistic-Character-Design-illustration",
+          },
+          /*
+          description:
+            "Work themed editorial vector illustrations for a corporate client (Upwork)",
+          */
+          thumbnail: {
+            src: "cihangelerli/thumbnails/thumbnail-illustration-work.webp",
+            alt: "Work themed editorial vector illustrations for a corporate client (Upwork)",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-work-01.webp",
+              alt: "Work themed editorial vector illustrations for a corporate client (Upwork)",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-illustration-work-02.webp",
+              alt: "Work themed editorial vector illustrations for a corporate client (Upwork)",
+            },
+          ],
+        },
+      ],
+    },
+
+    {
+      id: "isometric-game-art",
+      label: "Isometric Art",
+      description:
+        "Find my favorite isometric illustrations and assets for various game and animation projects here 📍",
+      projects: [
+        {
+          id: "isometric-game-art-project-1",
+          title: "Code Name: Cat City",
+          subtitle:
+            "Vector game art assets and illustrations for a mobile game",
+          /*  
+          link: { label: "Link", url: "https://example.com/" },
+          */
+          description:
+            "Was commissioned to create a series of isometric vector illustrations and game assets for a sliding seas clone set in a city where cats live. The project was cancelled.",
+          thumbnail: {
+            src: "cihangelerli/thumbnails/thumbnail-isometric-cats.webp",
+            alt: "Colorful isometric game scene with cats on green paths and small structures",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-cats-01.webp",
+              alt: "Colorful isometric game scene with green paths and small structures",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-cats-02.webp",
+              alt: "Detail of a colorful isometric game scene with green paths and small structures",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-cats-03.webp",
+              alt: "Detail of a colorful isometric game scene with green paths and small structures",
+            },
+          ],
+        },
+        {
+          id: "isometric-game-art-project-2",
+          title: "Pixel İstanbul",
+          subtitle:
+            "Isometric pixel art city illustration for an animation film project",
+          link: {
+            label: "Watch the film on Behance",
+            url: "https://www.behance.net/gallery/133918589/Logo-36th-Anniversary/",
+          },
+          description:
+            "Isometric pixel art city and building illustrations and assets created for an animated film project. The growth and progress of the subject company over the years was visualized through the growth and progression of the company building.",
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-isometric-pixelcity.webp",
+            alt: "Collection of pixel art isometric buildings and animation assets",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-01.webp",
+              alt: "Wide pixel-art city block with streets, buildings, trees, and a waterfront",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-02.webp",
+              alt: "Sketch of a detailed isometric city illustration with buildings and streets and other assets",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-03.webp",
+              alt: "Sketch of an isometric city buildings and environment assets arranged on a grid",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-pixelcity-04.webp",
+              alt: "Sketch of an isometric building and its growth stages as assets arranged on a grid",
+            },
+          ],
+        },
+        {
+          id: "isometric-game-art-project-3",
+          title: "Surreal isometric animation scene",
+          subtitle:
+            "Escher-inspired isometric illustration for an animation film project",
+          link: {
+            label: "Watch the film on Behance",
+            url: "https://www.behance.net/gallery/133918589/Logo-36th-Anniversary/",
+          },
+          description:
+            "Isometric vector illustration and assets created for an animated film project. The scene was inspired by Escher's work and features surreal architecture and impossible structures.",
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-isometric-surreal.webp",
+            alt: "Collection of vector art isometric building and other animation assets",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-surreal-01.webp",
+              alt: "A surreal isometric scene vector illustration with impossible structures and Escher-inspired architecture",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-surreal-02.webp",
+              alt: "A surreal isometric scene vector illustration with impossible structures and Escher-inspired architecture",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-surreal-03.webp",
+              alt: "Sketch of a surreal isometric scene and its assets",
+            },
+          ],
+        },
+        {
+          id: "isometric-game-art-project-4",
+          title: "Isometric Lille",
+          subtitle:
+            "An isometric game project set in the city of Lille, France",
+          /*
+          link: { label: "Link", url: "https://example.com/" },
+          */
+          description:
+            "Isometric vector illustration and assets created for a game project that uses the actual city of Lille and its landmark buildings in France as its setting.",
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-isometric-lille.webp",
+            alt: "Collection of vector art isometric buildings and game art assets",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-lille-01.webp",
+              alt: "Sketch of an isometric city buildings and environment assets arranged on a grid",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-lille-02.webp",
+              alt: "Sketch of an isometric city buildings and environment assets arranged on a grid",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-lille-03.webp",
+              alt: "Sketch of an isometric river tiles and environment assets arranged on a grid",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-lille-04.webp",
+              alt: "Sketch of an isometric river tiles and environment assets arranged on a grid",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-isometric-lille-05.webp",
+              alt: "Sketch of an isometric river tiles and environment assets arranged on a grid",
+            },
+          ],
+        },
+      ],
+    },
+
+    {
+      id: "game-backgrounds",
+      label: "Game Backgrounds",
+      description:
+        "Some of my best raster and vector background illustrations and layered assets for games and other digital products ✌️",
+      projects: [
+        {
+          id: "game-backgrounds-project-1",
+          title: "Game Backgrounds - I",
+          subtitle:
+            "Layered background illustrations and assets for a visual novel style game",
+          /*  
+          link: { label: "Link", url: "https://example.com/" },
+          description:
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          */
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-game-background-telenovella.webp",
+            alt: "Layered background illustrations and assets for a visual novel style game",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-game-background-telenovella-01.webp",
+              alt: "Layered background illustrations and assets for a visual novel style game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-game-background-telenovella-02.webp",
+              alt: "Layered background illustrations and assets for a visual novel style game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-game-background-telenovella-03.webp",
+              alt: "Layered background illustrations and assets for a visual novel style game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-game-background-telenovella-04.webp",
+              alt: "Layered background illustrations and assets for a visual novel style game",
+            },
+          ],
+        },
+        {
+          id: "game-backgrounds-project-2",
+          title: "Game Backgrounds - II",
+          subtitle:
+            "Vector background illustrations and animation assets for a browser based animation SAAS startup",
+          link: { label: "Link", url: "https://www.animatron.com/studio" },
+          /*
+          description:
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          */
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-game-background-zombie-walk.webp",
+            alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-game-background-zombie-walk-01.webp",
+              alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup ",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-game-background-zombie-walk-02.webp",
+              alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup ",
             },
           ],
         },
