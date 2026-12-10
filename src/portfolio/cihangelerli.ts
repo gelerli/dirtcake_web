@@ -89,7 +89,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
           id: "case-study-1",
           title: "Case Study - I",
           subtitle:
-            "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations for a job application case study that reflects my skills for in Game art and 2D illustration, Game Asset Production, Background Illstration and UI Design...",
+            "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations for a job application case study that reflects my skills for in Game art and 2D illustration, Game Asset Production, Background and UI Illustration...",
           /*  
           link: { label: "Link", url: "https://example.com/" },
           description:
