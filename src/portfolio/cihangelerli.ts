@@ -365,8 +365,117 @@ export const CIHAN_GELERLI_PORTFOLIO = {
             },
           ],
         },
+      ],
+    },
+
+    {
+      id: "iconography",
+      label: "Iconography & UI Illustration",
+      description:
+        "A selection of my UI Illustration and Iconography work for Web and Mobile Games... Click the thumbnail to see more 👉",
+      projects: [
         {
-          id: "ui-design-project-5",
+          id: "UI-illus-1",
+          title: "Vector Game Icons",
+          subtitle: "Vector Icons & Assets For Match 3 Puzzle Game",
+          link: {
+            label: "Download free vector assets here",
+            url: "https://www.dirtcakestudio.com/freebies",
+          },
+          description:
+            "Absolutely free illustrated vector icons and vector UI assets, NO STRINGS ATTACHED. You can use them in your personal or commercial projects, please just make sure to credit me if you do...",
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-UI_illus-01.webp",
+            alt: "Vector Icons & Game Assets Illustrations For Match 3 Puzzle Game",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-01-01.webp",
+              alt: "Vector Icons & Assets Illustrations For Match 3 Puzzle Game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-01-02.webp",
+              alt: "Vector Icons & Assets Illustrations For Match 3 Puzzle Game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-01-03.webp",
+              alt: "Vector Icons & Assets Illustrations For Match 3 Puzzle Game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-01-04.webp",
+              alt: "Vector Icons & Assets Illustrations For Match 3 Puzzle Game",
+            },
+          ],
+        },
+        {
+          id: "UI-illus-2",
+          title: "Low-Poly Game UI Icons",
+          subtitle: "Low Poly style illustrated Game UI vector icons",
+          link: {
+            label: "Download free vector assets here",
+            url: "https://www.dirtcakestudio.com/freebies",
+          },
+          description:
+            "Absolutely free illustrated vector icons and vector UI assets, NO STRINGS ATTACHED. You can use them in your personal or commercial projects, please just make sure to credit me if you do...",
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-UI_illus-02.webp",
+            alt: "Low Poly style illustrated Game UI vector icons",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-02-01.webp",
+              alt: "Low Poly style illustrated Game UI vector icons",
+            },
+          ],
+        },
+        {
+          id: "UI-illus-3",
+          title: "Isometric Vector Game Icons",
+          subtitle: "Vector Main Menu Icons for an Aquarium Themed Game",
+          link: { label: "Link", url: "https://gamepins.com/" },
+          description:
+            "Some examples of vector illustrated main menu icons for an aquarium themed game",
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-UI_illus-03.webp",
+            alt: "Vector illustrated main menu icons for an aquarium themed game",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-01.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-02.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-03.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-04.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-05.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-06.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-07.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-UI_illus-03-08.webp",
+              alt: "Vector illustrated main menu icons for an aquarium themed game",
+            },
+          ],
+        },
+        {
+          id: "UI-illus-4",
           title: "gamepins avatars",
           subtitle:
             "Illustrated vector icons for user avatars for gaming portal website",
@@ -376,42 +485,38 @@ export const CIHAN_GELERLI_PORTFOLIO = {
             "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
           */
           thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-UI-gamepins-avatars.webp",
+            src: "/cihangelerli/thumbnails/thumbnail-UI_illus-04.webp",
             alt: "illustrated icons for user avatars for gaming portal website",
           },
           gallery: [
             {
-              src: "/cihangelerli/gallery/gallery-UI-gamepins-avatars.webp",
+              src: "/cihangelerli/gallery/gallery-UI_illus-04-01.webp",
               alt: "illustrated icons for user avatars for gaming portal website",
             },
           ],
         },
         {
-          id: "ui-design-project-6",
-          title: "MISC. ICONS & ASSETS",
-          subtitle: "illustrated icons and vector UI assets for various games",
-          link: {
-            label: "get free vector assets here",
-            url: "https://www.dirtcakestudio.com/freebies",
-          },
+          id: "UI-illus-5",
+          title: "Painted Game Icons",
+          subtitle:
+            "Painted game icon designs and illustrations for play screen UI",
+          /*  
+          link: { label: "Link", url: "https://example.com/" },
           description:
-            "Absolutely free illustrated icons and vector UI assets, NO STRINGS ATTACHED. You can use them in your personal or commercial projects, just make sure to credit me if you do...",
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          */
           thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-UI-MISC.webp",
-            alt: "illustrated icons and UI assets for various games",
+            src: "/cihangelerli/thumbnails/thumbnail-UI_illus-05.webp",
+            alt: "Painted game icon designs and illustrations for play screen UI",
           },
           gallery: [
             {
-              src: "/cihangelerli/gallery/gallery-UI-MISC-illu-ui-icons-vector.webp",
-              alt: "illustrated icons and UI assets for various games - Vector UI icons",
+              src: "/cihangelerli/gallery/gallery-case-1-asset-01.webp",
+              alt: "Painted game icon designs and illustrations for play screen UI",
             },
             {
-              src: "/cihangelerli/gallery/gallery-UI-MISC-lowpoly-vector-icons.webp",
-              alt: "illustrated icons and UI assets for various games - Low-poly vector icons",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-UI-MISC-qa-illu-icons.webp",
-              alt: "illustrated icons and UI assets for various games - Illustrated QA icons",
+              src: "/cihangelerli/gallery/gallery-case-1-asset-02.webp",
+              alt: "Painted game icon designs and illustrations for play screen UI",
             },
           ],
         },

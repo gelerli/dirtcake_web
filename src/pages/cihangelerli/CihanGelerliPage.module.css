@@ -292,8 +292,8 @@
 .category {
   position: relative;
   display: grid;
-  min-height: 260px;
-  padding: 40px 40px 38px 50px;
+  min-height: 220px;
+  padding: 30px 40px 28px 50px;
   grid-template-columns: 310px minmax(0, 1fr);
   column-gap: 50px;
   align-items: start;

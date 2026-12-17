@@ -21,17 +21,6 @@
     "width": 240,
     "height": 180
   },
-  "cihangelerli/thumbnails/thumbnail-UI-MISC": {
-    "kind": "thumb",
-    "v": "94f0007c",
-    "variants": [
-      240,
-      480,
-      720
-    ],
-    "width": 240,
-    "height": 180
-  },
   "cihangelerli/thumbnails/thumbnail-UI-PB": {
     "kind": "thumb",
     "v": "fffad1a5",
@@ -57,6 +46,61 @@
   "cihangelerli/thumbnails/thumbnail-UI-gamepins-avatars": {
     "kind": "thumb",
     "v": "e2fcc7d1",
+    "variants": [
+      240,
+      480,
+      720
+    ],
+    "width": 240,
+    "height": 180
+  },
+  "cihangelerli/thumbnails/thumbnail-UI_illus-01": {
+    "kind": "thumb",
+    "v": "cc1e06a3",
+    "variants": [
+      240,
+      480,
+      720
+    ],
+    "width": 240,
+    "height": 180
+  },
+  "cihangelerli/thumbnails/thumbnail-UI_illus-02": {
+    "kind": "thumb",
+    "v": "6e2353e7",
+    "variants": [
+      240,
+      480,
+      720
+    ],
+    "width": 240,
+    "height": 180
+  },
+  "cihangelerli/thumbnails/thumbnail-UI_illus-03": {
+    "kind": "thumb",
+    "v": "cc7c00ba",
+    "variants": [
+      240,
+      480,
+      720
+    ],
+    "width": 240,
+    "height": 180
+  },
+  "cihangelerli/thumbnails/thumbnail-UI_illus-04": {
+    "kind": "thumb",
+    "v": "1d60c52c",
+    "variants": [
+      240,
+      480,
+      720
+    ],
+    "width": 240,
+    "height": 180
+  },
+  "cihangelerli/thumbnails/thumbnail-UI_illus-05": {
+    "kind": "thumb",
+    "v": "b35c1300",
     "variants": [
       240,
       480,
@@ -305,36 +349,6 @@
       960
     ],
     "width": 854,
-    "height": 480
-  },
-  "cihangelerli/gallery/gallery-UI-MISC-illu-ui-icons-vector": {
-    "kind": "gallery",
-    "v": "aad4990b",
-    "variants": [
-      480,
-      960
-    ],
-    "width": 356,
-    "height": 480
-  },
-  "cihangelerli/gallery/gallery-UI-MISC-lowpoly-vector-icons": {
-    "kind": "gallery",
-    "v": "1f351de7",
-    "variants": [
-      480,
-      960
-    ],
-    "width": 717,
-    "height": 480
-  },
-  "cihangelerli/gallery/gallery-UI-MISC-qa-illu-icons": {
-    "kind": "gallery",
-    "v": "2319023c",
-    "variants": [
-      480,
-      960
-    ],
-    "width": 1155,
     "height": 480
   },
   "cihangelerli/gallery/gallery-UI-PB-Events_01": {
@@ -757,14 +771,144 @@
     "width": 854,
     "height": 480
   },
-  "cihangelerli/gallery/gallery-UI-gamepins-avatars": {
+  "cihangelerli/gallery/gallery-UI_illus-01-01": {
     "kind": "gallery",
-    "v": "7c8e9811",
+    "v": "4330eb5e",
     "variants": [
       480,
       960
     ],
-    "width": 800,
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-01-02": {
+    "kind": "gallery",
+    "v": "d7d60b16",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-01-03": {
+    "kind": "gallery",
+    "v": "24f4c0df",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-01-04": {
+    "kind": "gallery",
+    "v": "4a1c4c5d",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-02-01": {
+    "kind": "gallery",
+    "v": "7462673d",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-01": {
+    "kind": "gallery",
+    "v": "1971e51a",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-02": {
+    "kind": "gallery",
+    "v": "20117ef8",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-03": {
+    "kind": "gallery",
+    "v": "c2605806",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-04": {
+    "kind": "gallery",
+    "v": "c6dd446d",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-05": {
+    "kind": "gallery",
+    "v": "d5d6b396",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-06": {
+    "kind": "gallery",
+    "v": "76f41bf4",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-07": {
+    "kind": "gallery",
+    "v": "c7d025d3",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-03-08": {
+    "kind": "gallery",
+    "v": "78518f39",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 720,
+    "height": 480
+  },
+  "cihangelerli/gallery/gallery-UI_illus-04-01": {
+    "kind": "gallery",
+    "v": "9561f4a6",
+    "variants": [
+      480,
+      960
+    ],
+    "width": 1001,
     "height": 480
   },
   "cihangelerli/gallery/gallery-case-1-asset-01": {
