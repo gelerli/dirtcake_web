@@ -80,56 +80,6 @@ export const CIHAN_GELERLI_PORTFOLIO = {
   },
   categories: [
     {
-      id: "case-study",
-      label: "Case Study",
-      description:
-        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, and Background Illstration... Click the thumbnail to see the details 👉",
-      projects: [
-        {
-          id: "case-study-1",
-          title: "Case Study - I",
-          subtitle:
-            "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations for a job application case study that reflects my skills for in Game art and 2D illustration, Game Asset Production, Background and UI Illustration...",
-          /*  
-          link: { label: "Link", url: "https://example.com/" },
-          description:
-            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-          */
-          thumbnail: {
-            src: "/cihangelerli/thumbnails/thumbnail-case-1.webp",
-            alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-          },
-          gallery: [
-            {
-              src: "/cihangelerli/gallery/gallery-case-1-layout-01.webp",
-              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-case-1-layout-02.webp",
-              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-case-1-overpaint-01.webp",
-              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-case-1-overpaint-02.webp",
-              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-case-1-asset-01.webp",
-              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-            },
-            {
-              src: "/cihangelerli/gallery/gallery-case-1-asset-02.webp",
-              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
-            },
-          ],
-        },
-      ],
-    },
-
-    {
       id: "ui-design",
       label: "UI Design",
       description:
@@ -837,6 +787,56 @@ export const CIHAN_GELERLI_PORTFOLIO = {
             {
               src: "/cihangelerli/gallery/gallery-game-background-zombie-walk-02.webp",
               alt: "Vector background illustrations and animation assets for a browser based animation SAAS startup ",
+            },
+          ],
+        },
+      ],
+    },
+
+    {
+      id: "case-study",
+      label: "Case Studies",
+      description:
+        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, and Background Illstration... Click the thumbnail to see the details 👉",
+      projects: [
+        {
+          id: "case-study-1",
+          title: "Case Study - I",
+          subtitle:
+            "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations for a job application case study that reflects my skills for in Game art and 2D illustration, Game Asset Production, Background and UI Illustration...",
+          /*  
+          link: { label: "Link", url: "https://example.com/" },
+          description:
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          */
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-case-1.webp",
+            alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-layout-01.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-layout-02.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-overpaint-01.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-overpaint-02.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-asset-01.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-case-1-asset-02.webp",
+              alt: "Layered Layout Designs, Illustrations and Game Assets, and Overpaint and Background Illustrations",
             },
           ],
         },
