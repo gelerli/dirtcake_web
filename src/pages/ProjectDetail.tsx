@@ -82,6 +82,7 @@ export default function ProjectDetail() {
     );
 
   const name = toyName(toy);
+  const isPoster = toy.collection === "POSTER DESIGN";
   const hasEditionCount = toy.edition.trim() !== "-";
   const editionLabel = hasEditionCount ? toy.editioninfo : "EDITION";
   const editionValue = hasEditionCount ? toy.edition : toy.editioninfo;
@@ -103,7 +104,7 @@ export default function ProjectDetail() {
               onMouseLeave={() => setIsHovered(false)}
               onFocus={() => setIsHovered(true)}
               onBlur={() => setIsHovered(false)}
-              className="relative aspect-[4/5] overflow-hidden bg-black/5 group"
+              className="relative aspect-[3/4] overflow-hidden bg-black/5 group"
             >
               <motion.div
                 className="flex h-full w-full"
@@ -214,33 +215,19 @@ export default function ProjectDetail() {
                   {toy.description}
                 </p>
               </div>
-              <dl className="grid grid-cols-2 gap-8 border-t border-black/5 pt-12">
-                <div>
-                  <dt className={labelClass}>YEAR</dt>
-                  <dd className="text-sm font-bold uppercase">{toy.year}</dd>
-                </div>
-                <div>
-                  <dt className={labelClass}>MATERIAL</dt>
-                  <dd className="text-sm font-bold uppercase">{toy.material}</dd>
-                </div>
-                <div>
-                  <dt className={labelClass}>{editionLabel}</dt>
-                  <dd className="text-sm font-bold uppercase">{editionValue}</dd>
-                </div>
-              </dl>
+              
 
-              {isAvailable(toy) && (
+              {isPoster ? (
                 <div className="border-t border-black/5 pt-8 max-w-md">
                   <p className="text-sm font-medium text-black/70 leading-relaxed mb-5">
-                    Some pieces are sold only through physical shops. Tell us
-                    what you&apos;re after and we&apos;ll point you to where you
-                    can get it.
+                    Need custom poster design, branding, or key art for your next
+                    event or release? Get in touch to build something loud together.
                   </p>
                   <Link
-                    to={`/contact?piece=${toy.slug}`}
+                    to="/contact"
                     className="inline-flex items-center gap-4 bg-black text-white px-8 py-4 rounded-full text-xs font-bold tracking-[0.3em] uppercase hover:bg-neon-green hover:text-black transition-colors duration-300 group"
                   >
-                    Ask where to get it
+                    LET&apos;S TALK!
                     <ArrowRight
                       size={16}
                       aria-hidden="true"
@@ -266,7 +253,62 @@ export default function ProjectDetail() {
                     </a>
                   </p>
                 </div>
+              ) : (
+                isAvailable(toy) && (
+                  <div className="border-t border-black/5 pt-8 max-w-md">
+                    <p className="text-sm font-medium text-black/70 leading-relaxed mb-5">
+                      Some pieces are sold only through physical shops. Tell us
+                      what you&apos;re after and we&apos;ll point you to where
+                      you can get it.
+                    </p>
+                    <Link
+                      to={`/contact?piece=${toy.slug}`}
+                      className="inline-flex items-center gap-4 bg-black text-white px-8 py-4 rounded-full text-xs font-bold tracking-[0.3em] uppercase hover:bg-neon-green hover:text-black transition-colors duration-300 group"
+                    >
+                      Ask where to get it
+                      <ArrowRight
+                        size={16}
+                        aria-hidden="true"
+                        className="group-hover:translate-x-1 transition-transform"
+                      />
+                    </Link>
+                    <p className="mt-5 text-[11px] font-bold tracking-[0.2em] uppercase text-black/60">
+                      Or{" "}
+                      <a
+                        href={SOCIAL_URLS.instagram}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="underline underline-offset-4 hover:text-neon-pink transition-colors"
+                      >
+                        DM us on Instagram
+                      </a>{" "}
+                      ·{" "}
+                      <a
+                        href={`mailto:${EMAIL}?subject=${encodeURIComponent(name)}`}
+                        className="underline underline-offset-4 hover:text-neon-pink transition-colors"
+                      >
+                        email
+                      </a>
+                    </p>
+                  </div>
+                )
               )}
+
+              <dl className="grid grid-cols-2 gap-8 border-t border-black/5 pt-12">
+                <div>
+                  <dt className={labelClass}>YEAR</dt>
+                  <dd className="text-sm font-bold uppercase">{toy.year}</dd>
+                </div>
+                <div>
+                  <dt className={labelClass}>MATERIAL</dt>
+                  <dd className="text-sm font-bold uppercase">{toy.material}</dd>
+                </div>
+                <div>
+                  <dt className={labelClass}>{editionLabel}</dt>
+                  <dd className="text-sm font-bold uppercase">{editionValue}</dd>
+                </div>
+              </dl>
+              
             </motion.div>
           </div>
         </div>
