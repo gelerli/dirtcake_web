@@ -83,7 +83,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
       id: "ui-design",
       label: "UI Design",
       description:
-        "User interface design and UI illustration projects (like icons, avatars, etc) for games, apps and other digital products 👾",
+        "Freelance User Interface Design for desktop and mobile games, from indie projects to established studio titles 👾",
       projects: [
         {
           id: "ui-design-project-1",
@@ -372,7 +372,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
       id: "iconography",
       label: "Iconography & UI Illustration",
       description:
-        "A selection of my UI Illustration and Iconography work for Web and Mobile Games... Click the thumbnail to see more 👉",
+        "A selection of my UI Illustration and Iconography work for Web and Mobile Games 🎨",
       projects: [
         {
           id: "UI-illus-1",
@@ -527,7 +527,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
       id: "illustration",
       label: "Illustration",
       description:
-        "My personal selection of illustrations and posters I did for a wide variety of projects and clients. Click on the thumbnails to view details for each project. 👉",
+        "My personal selection of posters and illustrations done for a wide variety of projects and clients 👉",
       projects: [
         {
           id: "illustration-project-1",
@@ -696,7 +696,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
       id: "isometric-game-art",
       label: "Isometric Art",
       description:
-        "Find my favorite isometric illustrations and assets for various game and animation projects here 📍",
+        "Find my favorite isometric illustrations and vector assets for various game and animation projects here 📍",
       projects: [
         {
           id: "isometric-game-art-project-1",
@@ -902,7 +902,7 @@ export const CIHAN_GELERLI_PORTFOLIO = {
       id: "case-study",
       label: "Case Studies",
       description:
-        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, and Background Illstration... Click the thumbnail to see the details 👉",
+        "A case study that reflects my skills in Game art and 2D illustration, Game Asset Production, and Background Illustration 🖌️",
       projects: [
         {
           id: "case-study-1",
@@ -947,6 +947,81 @@ export const CIHAN_GELERLI_PORTFOLIO = {
         },
       ],
     },
+
+    {
+      id: "graphic-design",
+      label: "Graphic Design",
+      description:
+        "Graphic Design Projects that I have hands-on contributions and did art direction ... 🎯",
+      projects: [
+        {
+          id: "graphic-design-1",
+          title: "Istanbul Coffee Festival Branding and Poster Design",
+          subtitle:
+            "Branding and Poster Design for the 12th Istanbul Coffee Festival 2026. The design blends modern aesthetics with contemporary coffee culture to create a visually compelling identity that includes a unique visual language with tailored illustrations, applied to posters, outdoor advertising, social media, papercups, wristbands, wearables etc..",
+          /*  
+          link: { label: "Link", url: "https://example.com/" },
+          description:
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+          */
+          thumbnail: {
+            src: "/cihangelerli/thumbnails/thumbnail-graphic-design-icf2026.webp",
+            alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+          },
+          gallery: [
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-01.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-02.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-03.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-04.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-05.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-06.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-07.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-08.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-09.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-10.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-11.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+            {
+              src: "/cihangelerli/gallery/gallery-icf-branding-poster-design-12.webp",
+              alt: "the poster and branding designs for the 12th Istanbul Coffee Festival 2026",
+            },
+          ],
+        },
+      ],
+    },
+
   ] satisfies PortfolioCategory[],
   ui: {
     navigation: {

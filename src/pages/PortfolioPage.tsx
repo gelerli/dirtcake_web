@@ -382,7 +382,7 @@ export default function PortfolioPage({
                           />
                           <span className={styles.thumbnailOverlay}>
                             {/* <span>{project.title}</span> */}
-                            <span>Click to view details 👀</span>
+                            <span>Click to view project details ↓</span>
                           </span>
                         </button>
 
