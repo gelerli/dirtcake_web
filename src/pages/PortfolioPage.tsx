@@ -380,7 +380,12 @@ export default function PortfolioPage({
                             alt={project.thumbnail.alt}
                             eager={categoryIndex === 0 && index < 4}
                           />
+                          <span className={styles.thumbnailOverlay}>
+                            {/* <span>{project.title}</span> */}
+                            <span>Click to view details 👀</span>
+                          </span>
                         </button>
+
                       );
                     })}
                   </div>
