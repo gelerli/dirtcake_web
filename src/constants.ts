@@ -68,7 +68,7 @@ export const TOYS: Toy[] = [
     year: "2023",
     material: "Resin",
     editioninfo: "LIMITED EDITION",
-    edition: "12 PIECES, 1 AVAILABLE",
+    edition: "12 PIECES, SOLD OUT",
     collection: "DESIGNER TOYS",
   },
   {
@@ -214,7 +214,7 @@ export const TOYS: Toy[] = [
     year: "2024",
     material: "Resin",
     editioninfo: "LIMITED EDITION",
-    edition: "10 PIECES, 5 AVAILABLE",
+    edition: "10 PIECES, 4 AVAILABLE",
     collection: "DESIGNER TOYS",
   },
   {
@@ -253,7 +253,7 @@ export const TOYS: Toy[] = [
     year: "2024",
     material: "Resin",
     editioninfo: "LIMITED EDITION",
-    edition: "14 PIECES, 5 AVAILABLE.",
+    edition: "14 PIECES, 4 AVAILABLE.",
     collection: "DESIGNER TOYS",
   },
   {
@@ -541,7 +541,7 @@ export const TOYS: Toy[] = [
     year: "2026",
     material: "Resin",
     editioninfo: "LIMITED EDITION",
-    edition: "12 PIECES, 6 AVAILABLE",
+    edition: "12 PIECES, 3 AVAILABLE",
     collection: "ACTION FIGURES",
   },
 
@@ -585,7 +585,7 @@ export const TOYS: Toy[] = [
     year: "2026",
     material: "Resin",
     editioninfo: "LIMITED EDITION",
-    edition: "7 PIECES, 5 AVAILABLE",
+    edition: "7 PIECES, 4 AVAILABLE",
     collection: "ACTION FIGURES",
   },
 
@@ -630,6 +630,40 @@ export const TOYS: Toy[] = [
     ],
     description:
       "We were tasked to design the poster and branding for the 12th Istanbul Coffee Festival 2026. The design blends modern aesthetics with contemporary coffee culture to create a visually compelling identity that includes a unique visual language with tailored illustrations, applied to posters, outdoor advertising, social media, papercups, wristbands, wearables etc..",
+    year: "2026",
+    material: "Digital and Print Media",
+    editioninfo: " ",
+    edition: " ",
+    collection: "POSTER DESIGN",
+  },
+
+  {
+    id: 16,
+    slug: "icaf2026",
+    title: "ICAF 2026",
+    subtitle: "POSTER",
+    info: "Poster Design and Illustration for Istanbul Comics and Arts Festival 2026",
+    color: "text-neon-pink",
+    neonClass: "neon-text-pink",
+    coverImage: "/images/icaf-2026-poster-illustration-design-01.webp",
+    coverAlt:
+      "the poster and branding designs for Istanbul Comics and Arts Festival 2026",
+    galleryImages: [
+      "/images/icaf-2026-poster-illustration-design-01.webp",
+      "/images/icaf-2026-poster-illustration-design-02.webp",
+      "/images/icaf-2026-poster-illustration-design-03.webp",
+      "/images/icaf-2026-poster-illustration-design-04.webp",
+      "/images/icaf-2026-poster-illustration-design-05.webp",
+    ],
+    galleryAlt: [
+      "the poster and branding designs for Istanbul Comics and Arts Festival 2026",
+      "the poster and branding designs for Istanbul Comics and Arts Festival 2026",
+      "the poster and branding designs for Istanbul Comics and Arts Festival 2026",
+      "the poster and branding designs for Istanbul Comics and Arts Festival 2026",
+      "the poster and branding designs for Istanbul Comics and Arts Festival 2026",
+    ],
+    description:
+      "We were tasked to design the poster and illustration for the Istanbul Comics and Arts Festival 2026. The illustration was tailored to depict the event venue and depicts the multi-faceted essence of the festival, applied to posters, outdoor advertising, social media etc..",
     year: "2026",
     material: "Digital and Print Media",
     editioninfo: " ",
